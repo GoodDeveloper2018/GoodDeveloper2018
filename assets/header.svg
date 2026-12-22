@@ -18,7 +18,7 @@
             </defs>
         
       <g transform="translate(427, 100) scale(1, 1) translate(-427, -100)">
-        <path d="" fill="url(#linear)" opacity="0.4" >
+        <path d="" fill="url(#linear)" opacity="1" >
           <animate
               attributeName="d"
               dur="20s"
@@ -30,7 +30,7 @@
               values="M0 0L 0 120Q 213.5 160 427 130T 854 155L 854 0 Z;M0 0L 0 145Q 213.5 160 427 140T 854 130L 854 0 Z;M0 0L 0 165Q 213.5 135 427 165T 854 130L 854 0 Z;M0 0L 0 120Q 213.5 160 427 130T 854 155L 854 0 Z">
           </animate>
         </path>
-        <path d="" fill="url(#linear)" opacity="0.4" >
+        <path d="" fill="url(#linear)" opacity="1" >
           <animate
             attributeName="d"
             dur="20s"
@@ -44,6 +44,6 @@
         </path>
       </g>
          <text text-anchor="middle" dominant-baseline="middle" x="50%" y="36%" class="text" style="fill:#ffffff;" stroke="#none" stroke-width="1" >Arsh Purohit</text>
-        <text text-anchor="middle" dominant-baseline="middle" x="50%" y="58%" class="desc" style="fill:#ffffff;">CS & Math @ Northeastern • ML • Cloud • Quant</text>
+        <text text-anchor="middle" dominant-baseline="middle" x="50%" y="58%" class="desc" style="fill:#ffffff;">CS &amp; Math @ Northeastern • ML • Cloud • Quant</text>
       </svg>
     
